@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Hari Chari — UI/UX-Focused Flutter &amp; Full-Stack Freelance Developer</title>
+  <meta name="description" content="Portfolio of Neelagiri Hari Bramha Chari — Freelance Flutter Mobile App Developer & Full-Stack Laravel Web Engineer. 7 Google Play Store apps and 10+ live websites delivered." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    (function () {
+      try {
+        var savedTheme = localStorage.getItem('nhb-theme');
+        if (savedTheme === 'light' || savedTheme === 'dark') {
+          document.documentElement.setAttribute('data-theme', savedTheme);
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body data-active-tab="home">
+  <!-- Large Screen Animated Full-Width Top Navigation Bar -->
+  <header class="top-navbar" id="top-navbar">
+    <div class="container top-navbar__inner">
+      <a href="#top" class="brand" aria-label="Hari Chari Home">
+        <span class="brand__mark">HC</span>
+        <span class="brand__text">
+          <strong>Hari Chari</strong>
+          <span>Mobile &amp; Web Engineer</span>
+        </span>
+      </a>
+
+      <nav class="top-nav" id="top-nav" aria-label="Primary Navigation">
+        <span class="top-nav__line" id="top-nav-line" aria-hidden="true"></span>
+        <a href="#featured" class="top-nav__link is-active" data-section="featured">Showcase</a>
+        <a href="#projects" class="top-nav__link" data-section="projects">All Work</a>
+        <a href="#craft" class="top-nav__link" data-section="craft">UI/UX Craft</a>
+        <a href="#services" class="top-nav__link" data-section="services">Services</a>
+        <a href="#experience" class="top-nav__link" data-section="experience">Experience</a>
+      </nav>
+
+      <div class="top-actions">
+        <button type="button" class="mode-toggle" data-theme-toggle aria-label="Toggle Light and Dark mode">
+          <span class="mode-toggle__sun" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41"/></svg>
+          </span>
+          <span class="mode-toggle__moon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          </span>
+          <span data-theme-label>Dark</span>
+        </button>
+
+        <a href="#hire" class="btn btn--primary btn--sm">Hire Me</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile App Top Bar (Only visible <= 768px) -->
+  <header class="mobile-topbar">
+    <div class="mobile-topbar__left">
+      <img src="images/hari.png" alt="Hari Chari" class="mobile-topbar__avatar" />
+      <div class="mobile-topbar__meta">
+        <strong>Hari Chari</strong>
+        <span>Flutter &amp; Web Engineer</span>
+      </div>
+    </div>
+    <div class="mobile-topbar__right">
+      <button type="button" class="icon-btn" data-theme-toggle aria-label="Toggle Light and Dark mode">
+        <span class="mode-toggle__sun" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41"/></svg>
+        </span>
+        <span class="mode-toggle__moon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top" class="app-main">
+    <!-- ==================== SCREEN: HOME (Mobile Tab 1) ==================== -->
+    <section class="hero section mobile-screen is-active" data-screen="home">
+      <div class="container">
+        <div class="hero-layout">
+          <div class="hero-copy">
+            <div class="freelance-status">
+              <span class="live-dot" aria-hidden="true"></span>
+              <span>Available for Freelance</span>
+            </div>
+
+            <h1 class="hero-heading">
+              <span class="hero-greeting">Hi, I’m</span>
+              <span class="typewriter-wrap" aria-live="polite">
+                <span id="typewriter-text">Neelagiri Hari Bramha Chari</span><span class="typewriter-cursor" aria-hidden="true">|</span>
+              </span>
+              <span class="hero-heading__sub">Designing &amp; engineering intuitive mobile apps and modern web platforms.</span>
+            </h1>
+
+            <div class="hero-role-strip" aria-hidden="true">
+              <span class="role-badge is-active" data-role-idx="0">Identity</span>
+              <span class="role-badge" data-role-idx="1">Flutter &amp; Dart</span>
+              <span class="role-badge" data-role-idx="2">Laravel &amp; MySQL</span>
+              <span class="role-badge" data-role-idx="3">UI/UX Design</span>
+            </div>
+
+            <p class="hero-lead">
+              Based in Vijayawada, India, I bring 2 years of production engineering experience—shipping <strong>7 Google Play Store apps</strong> and <strong>10+ live web platforms</strong> with a UI/UX designer’s focus on clarity and reliable backends.
+            </p>
+
+            <div class="hero-cta-row">
+              <a href="#hire" class="btn btn--primary btn--lg" data-go-tab="hire">
+                <span>Hire Me</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14m-7-7 7 7-7 7"/></svg>
+              </a>
+              <a href="#projects" class="btn btn--outline btn--lg" data-go-tab="work">
+                <span>Explore Work (18)</span>
+              </a>
+              <a href="Neelagiri_Hari_Resume%20(1)%20(1)_compressed.pdf" download="Neelagiri_Hari_Resume.pdf" class="btn btn--ghost btn--lg">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                <span>Resume PDF</span>
+              </a>
+            </div>
+
+            <div class="kpi-strip">
+              <div class="kpi-item">
+                <strong>7</strong>
+                <span>Play Store Apps</span>
+              </div>
+              <div class="kpi-item">
+                <strong>10+</strong>
+                <span>Live Web Platforms</span>
+              </div>
+              <div class="kpi-item">
+                <strong>10+</strong>
+                <span>REST APIs Built</span>
+              </div>
+              <div class="kpi-item">
+                <strong>4.5★</strong>
+                <span>Top App Rating</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Profile Section: "Ready to Work" Tag Above Image + Pure Clean Image Frame (Zero Text Below) -->
+          <div class="hero-profile-wrap">
+            <div class="ready-tag-wrap">
+              <span class="ready-tag">
+                <span class="live-dot" aria-hidden="true"></span>
+                <span>Ready to Work</span>
+              </span>
+            </div>
+
+            <div class="profile-card">
+              <div class="profile-card__glow" aria-hidden="true"></div>
+              <div class="profile-card__photo-box">
+                <img
+                  src="images/hari.png"
+                  alt="Neelagiri Hari Bramha Chari — Freelance Flutter and Full-Stack Developer"
+                  class="profile-card__img"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Mobile-Only App Store Horizontal Carousel inside Home Tab -->
+        <div class="mobile-appstore-feed">
+          <div class="mobile-feed-head">
+            <div>
+              <span class="micro-label">GOOGLE PLAY STORE</span>
+              <h3>Published Apps</h3>
+            </div>
+            <button type="button" class="link-action" data-go-tab="work">See all 18 &rarr;</button>
+          </div>
+          <div class="app-carousel" id="mobile-app-carousel"></div>
+        </div>
+
+        <!-- Mobile-Only Quick Hire Card inside Home Tab -->
+        <div class="mobile-quick-hire">
+          <div class="mobile-quick-hire__card">
+            <div>
+              <span class="micro-label">START A PROJECT</span>
+              <h3>Need a mobile app or website built?</h3>
+              <p>From clean UI/UX design to Play Store &amp; live web launch.</p>
+            </div>
+            <button type="button" class="btn btn--primary btn--sm" data-go-tab="hire">Hire Me</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Flagship Case Studies (Desktop & Tablet) -->
+    <section class="section section--tinted desktop-flow" id="featured">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Featured Showcase</span>
+          <h2 class="section-heading">Designed for real users, shipped to production</h2>
+          <p class="section-sub">A closer look at flagship mobile and full-stack ecosystems engineered end to end.</p>
+        </div>
+
+        <div class="spotlight-grid">
+          <article class="spotlight-card">
+            <div class="spotlight-visual spotlight-visual--a">
+              <div class="mini-phone">
+                <div class="mini-phone__notch"></div>
+                <div class="mini-phone__screen">
+                  <span class="ui-tag">Home Services</span>
+                  <strong>Zipty Booking</strong>
+                  <div class="ui-skeleton-row"><span></span><span></span></div>
+                  <div class="ui-cta-chip">Book Service &rarr;</div>
+                </div>
+              </div>
+              <span class="spotlight-badge">500+ Installs · 4.5★</span>
+            </div>
+            <div class="spotlight-body">
+              <span class="card-cat">On-Demand Mobile App · Flutter</span>
+              <h3>Zipty Home Services</h3>
+              <p>Frictionless booking flow for on-demand maid and home service professionals, pairing clean mobile UI with real-time scheduling REST APIs.</p>
+              <div class="spotlight-actions">
+                <a href="https://play.google.com/store/apps/details?id=com.kanagalatech.zipty&hl=en_IN" target="_blank" rel="noopener noreferrer" class="btn btn--outline btn--sm">Play Store</a>
+                <button type="button" class="btn btn--ghost btn--sm" data-open-project="zipty">Case Notes</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="spotlight-card">
+            <div class="spotlight-visual spotlight-visual--b">
+              <div class="mini-phone">
+                <div class="mini-phone__notch"></div>
+                <div class="mini-phone__screen">
+                  <span class="ui-tag">B2B Agri</span>
+                  <strong>PlantMart Pro</strong>
+                  <div class="ui-skeleton-row"><span></span><span></span></div>
+                  <div class="ui-cta-chip">Razorpay Pay</div>
+                </div>
+              </div>
+              <span class="spotlight-badge">500+ Installs · 4.4★</span>
+            </div>
+            <div class="spotlight-body">
+              <span class="card-cat">B2B Marketplace · Flutter + Razorpay</span>
+              <h3>PlantMart App</h3>
+              <p>Connects plant and nursery buyers with verified suppliers, integrating structured B2B lead workflows and Razorpay subscription billing.</p>
+              <div class="spotlight-actions">
+                <a href="https://play.google.com/store/apps/details?id=com.kanagalatech.plantmartapp&hl=en_IN" target="_blank" rel="noopener noreferrer" class="btn btn--outline btn--sm">Play Store</a>
+                <button type="button" class="btn btn--ghost btn--sm" data-open-project="plantmart">Case Notes</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="spotlight-card">
+            <div class="spotlight-visual spotlight-visual--c">
+              <div class="mini-browser">
+                <div class="mini-browser__bar"><i></i><i></i><i></i><span>anumixemahal.com</span></div>
+                <div class="mini-browser__body">
+                  <strong>Catalog Ordering System</strong>
+                  <span>Storefront &harr; WhatsApp Orders &harr; Admin</span>
+                </div>
+              </div>
+              <span class="spotlight-badge">Live Web · Catalog System</span>
+            </div>
+            <div class="spotlight-body">
+              <span class="card-cat">Full-Stack Web Platform · PHP &amp; MySQL</span>
+              <h3>AnuMixeMahal</h3>
+              <p>Full-stack catalog ordering system with user storefront and admin panel, integrating WhatsApp order placement and automated billing.</p>
+              <div class="spotlight-actions">
+                <a href="https://anumixemahal.com/" target="_blank" rel="noopener noreferrer" class="btn btn--outline btn--sm">Visit Site</a>
+                <button type="button" class="btn btn--ghost btn--sm" data-open-project="anumixemahal">Case Notes</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SCREEN: WORK (Mobile Tab 2) ==================== -->
+    <section class="section mobile-screen" id="projects" data-screen="work">
+      <div class="container">
+        <div class="section-header section-header--row">
+          <div>
+            <span class="section-eyebrow">Complete Portfolio (18 Projects)</span>
+            <h2 class="section-heading">Mobile Apps, Live Websites &amp; Systems</h2>
+            <p class="section-sub">Filter by platform or search by product name, industry, or tech stack.</p>
+          </div>
+          <div class="search-wrap">
+            <label for="project-search" class="sr-only">Search projects</label>
+            <div class="search-field">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+              <input type="search" id="project-search" placeholder="Search apps, websites, Laravel..." autocomplete="off" />
+            </div>
+          </div>
+        </div>
+
+        <div class="segmented-tabs" role="tablist" aria-label="Project categories">
+          <button type="button" class="seg-btn is-active" data-filter="all" role="tab" aria-selected="true">
+            All Work <span>18</span>
+          </button>
+          <button type="button" class="seg-btn" data-filter="mobile" role="tab" aria-selected="false">
+            Play Store Apps <span>7</span>
+          </button>
+          <button type="button" class="seg-btn" data-filter="web" role="tab" aria-selected="false">
+            Websites <span>10</span>
+          </button>
+          <button type="button" class="seg-btn" data-filter="system" role="tab" aria-selected="false">
+            Full-Stack <span>1</span>
+          </button>
+        </div>
+
+        <div class="projects-grid" id="projects-grid"></div>
+        <div class="mobile-work-list" id="mobile-work-list"></div>
+
+        <div class="empty-state" id="projects-empty" hidden>
+          <p>No projects matched your filter. Try another keyword or reset.</p>
+          <button type="button" class="btn btn--outline btn--sm" id="reset-filters">Reset Filters</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- UI/UX Craft & Design Philosophy (Desktop Flow + Home Tab on Mobile) -->
+    <section class="section section--tinted mobile-screen is-active" id="craft" data-screen="home">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">UI/UX &amp; Engineering Perspective</span>
+          <h2 class="section-heading">Clarity on the surface. Reliability underneath.</h2>
+          <p class="section-sub">Every interface is designed around real user habits—shortening booking steps, making storefronts effortless to browse, and keeping backends fast.</p>
+        </div>
+
+        <div class="bento-craft">
+          <article class="craft-card">
+            <span class="craft-num">01</span>
+            <h3>Approachable UI/UX Architecture</h3>
+            <p>Clean visual hierarchy, generous spacing, accessible Light &amp; Dark contrast, and device-native patterns across mobile apps and responsive websites.</p>
+          </article>
+          <article class="craft-card">
+            <span class="craft-num">02</span>
+            <h3>Production Flutter Delivery</h3>
+            <p>7 Google Play Store apps spanning multi-vendor e-commerce, food ordering, B2B agriculture, home services, and safety alerts—with real-time API sync.</p>
+          </article>
+          <article class="craft-card">
+            <span class="craft-num">03</span>
+            <h3>Full-Stack Laravel &amp; MySQL</h3>
+            <p>10+ RESTful APIs built, role-based Admin/Vendor panels, Razorpay payment integration, and optimized MySQL queries up to 25% faster.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SCREEN: SERVICES & STACK (Mobile Tab 3) ==================== -->
+    <section class="section mobile-screen" id="services" data-screen="services">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Freelance Services &amp; Stack</span>
+          <h2 class="section-heading">How we can work together</h2>
+          <p class="section-sub">Flexible freelance engagement—from designing &amp; shipping your MVP mobile app to building high-converting websites and admin APIs.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-box">
+            <div class="service-box__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg>
+            </div>
+            <h3>Flutter Mobile App Development</h3>
+            <p>End-to-end Android &amp; cross-platform Flutter apps with crisp UI, state management, REST integration, and Google Play Store deployment.</p>
+            <span class="service-meta">Flutter · Dart · Play Store</span>
+          </article>
+
+          <article class="service-box">
+            <div class="service-box__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/></svg>
+            </div>
+            <h3>Business &amp; E-Commerce Websites</h3>
+            <p>Modern, responsive storefronts, catalog ordering platforms, and organization portals crafted for clarity, speed, and mobile usability.</p>
+            <span class="service-meta">HTML5 · CSS3 · JS · Cloudflare</span>
+          </article>
+
+          <article class="service-box">
+            <div class="service-box__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 6h16M4 12h16M4 18h10"/><circle cx="19" cy="18" r="2"/></svg>
+            </div>
+            <h3>Laravel APIs &amp; Admin Dashboards</h3>
+            <p>Custom backend architecture, multi-vendor role-based panels, Razorpay payment gateways, and tuned MySQL schemas.</p>
+            <span class="service-meta">Laravel · PHP · MySQL · Razorpay</span>
+          </article>
+
+          <article class="service-box">
+            <div class="service-box__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 20h9M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
+            </div>
+            <h3>UI/UX Redesign &amp; Optimization</h3>
+            <p>Refreshing existing apps or sites into approachable Light/Dark experiences while improving speed and checkout conversion.</p>
+            <span class="service-meta">UI/UX · Speed · Bug Resolution</span>
+          </article>
+        </div>
+
+        <div class="stack-panel">
+          <div class="stack-panel__head">
+            <h3>Core Technical Stack</h3>
+            <span>Production tools &amp; frameworks</span>
+          </div>
+          <div class="stack-rows">
+            <div class="stack-row">
+              <strong>Mobile</strong>
+              <div class="chip-wrap">
+                <span>Flutter</span><span>Dart</span><span>Android</span><span>State Management</span><span>REST API Integration</span><span>Google Play Publishing</span>
+              </div>
+            </div>
+            <div class="stack-row">
+              <strong>Backend</strong>
+              <div class="chip-wrap">
+                <span>Laravel</span><span>PHP</span><span>RESTful APIs</span><span>MySQL</span><span>phpMyAdmin</span><span>Query Optimization</span>
+              </div>
+            </div>
+            <div class="stack-row">
+              <strong>Web &amp; Edge</strong>
+              <div class="chip-wrap">
+                <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Responsive UI</span><span>Cloudflare Workers</span>
+              </div>
+            </div>
+            <div class="stack-row">
+              <strong>Integrations</strong>
+              <div class="chip-wrap">
+                <span>Razorpay Gateway</span><span>Git &amp; GitHub</span><span>Postman</span><span>VS Code</span><span>XAMPP</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Education -->
+    <section class="section section--tinted mobile-screen" id="experience" data-screen="services">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Experience &amp; Education</span>
+          <h2 class="section-heading">Industry track record</h2>
+        </div>
+
+        <div class="exp-grid">
+          <article class="exp-card">
+            <div class="exp-card__top">
+              <span class="status-tag status-tag--live">06/2025 – Present</span>
+              <span>Vijayawada, India</span>
+            </div>
+            <h3>Flutter Developer (Mobile &amp; Backend)</h3>
+            <p class="exp-org">Kanagala Technologies</p>
+            <ul>
+              <li>Develop and maintain production Flutter apps end to end (UI, REST APIs, state management) published on Google Play Store.</li>
+              <li>Built and integrated 10+ Laravel RESTful APIs supporting both mobile and web clients.</li>
+              <li>Implemented secure auth systems and optimized MySQL queries, improving performance by up to 25%.</li>
+            </ul>
+          </article>
+
+          <article class="exp-card">
+            <div class="exp-card__top">
+              <span class="status-tag">03/2024 – 06/2025</span>
+              <span>Vijayawada, India</span>
+            </div>
+            <h3>Flutter Developer Intern</h3>
+            <p class="exp-org">Kanagala Technologies</p>
+            <ul>
+              <li>Built responsive Flutter UI screens, integrated REST APIs, and managed state across live client and product apps.</li>
+              <li>Hands-on full mobile lifecycle from build and testing to Google Play Store publishing.</li>
+            </ul>
+          </article>
+
+          <article class="exp-card">
+            <div class="exp-card__top">
+              <span class="status-tag">2022 – 2025</span>
+              <span>CGPA: 8.0</span>
+            </div>
+            <h3>B.Sc, MSCs</h3>
+            <p class="exp-org">Gowtham Degree College, Vijayawada</p>
+            <ul>
+              <li>Mathematics, Statistics, and Computer Science foundation paired with real-world commercial app development.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SCREEN: HIRE ME (Mobile Tab 4) ==================== -->
+    <section class="section mobile-screen" id="hire" data-screen="hire">
+      <div class="container">
+        <div class="hire-card">
+          <div class="hire-card__intro">
+            <span class="section-eyebrow">Hire Me · Freelance</span>
+            <h2 class="section-heading">Let’s build something users love</h2>
+            <p class="section-sub">
+              Need a Flutter app, an e-commerce store, or a custom Laravel backend? Reach out directly or send a quick project brief below.
+            </p>
+
+            <div class="quick-contact-grid">
+              <a href="https://wa.me/916302216549?text=Hi%20Hari%2C%20I%20would%20like%20to%20discuss%20a%20freelance%20project." target="_blank" rel="noopener noreferrer" class="quick-tile quick-tile--wa">
+                <strong>WhatsApp Chat</strong>
+                <span>Fastest response</span>
+              </a>
+              <a href="tel:+916302216549" class="quick-tile">
+                <strong>Call +91 63022 16549</strong>
+                <span>Direct phone</span>
+              </a>
+              <button type="button" class="quick-tile" data-copy="charineelagiri742@gmail.com">
+                <strong>Copy Email</strong>
+                <span>charineelagiri742@gmail.com</span>
+              </button>
+              <a href="Neelagiri_Hari_Resume%20(1)%20(1)_compressed.pdf" target="_blank" rel="noopener noreferrer" class="quick-tile">
+                <strong>Resume PDF</strong>
+                <span>View or download</span>
+              </a>
+            </div>
+          </div>
+
+          <form class="brief-form" id="hire-form" novalidate>
+            <h3>Send a Quick Project Brief</h3>
+            <div class="field-grid">
+              <div class="field">
+                <label for="client-name">Your Name</label>
+                <input type="text" id="client-name" placeholder="Your full name" required />
+              </div>
+              <div class="field">
+                <label for="client-email">Email</label>
+                <input type="email" id="client-email" placeholder="you@company.com" required />
+              </div>
+            </div>
+            <div class="field-grid">
+              <div class="field">
+                <label for="project-type">What are we building?</label>
+                <select id="project-type">
+                  <option value="Flutter Mobile App">Flutter Mobile App</option>
+                  <option value="E-Commerce / Business Website">E-Commerce / Business Website</option>
+                  <option value="Laravel Backend & REST API">Laravel Backend &amp; REST API</option>
+                  <option value="Full-Stack App + Admin Panel">Full-Stack App + Admin Panel</option>
+                  <option value="UI/UX Redesign">UI/UX Redesign</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="project-timeline">Timeline</label>
+                <select id="project-timeline">
+                  <option value="Immediate / ASAP">Immediate / ASAP</option>
+                  <option value="2 – 4 Weeks">2 – 4 Weeks</option>
+                  <option value="1 – 2 Months">1 – 2 Months</option>
+                  <option value="Ongoing Freelance">Ongoing Freelance</option>
+                </select>
+              </div>
+            </div>
+            <div class="field">
+              <label for="project-brief">Project Details</label>
+              <textarea id="project-brief" rows="4" placeholder="Describe your idea, features, or goals..." required></textarea>
+            </div>
+            <div class="form-btns">
+              <button type="submit" class="btn btn--primary btn--full">Send via Email</button>
+              <button type="button" id="send-whatsapp" class="btn btn--outline btn--full">Send via WhatsApp</button>
+            </div>
+            <p class="form-note" id="form-feedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Edge-to-Edge Animated Native Mobile Bottom Tab Bar (<= 768px) -->
+  <nav class="mobile-bottom-nav" id="mobile-bottom-nav" aria-label="Mobile App Navigation">
+    <span class="bottom-nav__indicator" id="bottom-nav-indicator" aria-hidden="true"></span>
+    <button type="button" class="bottom-nav__item is-active" data-tab="home">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>
+      <span>Home</span>
+    </button>
+    <button type="button" class="bottom-nav__item" data-tab="work">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+      <span>Projects</span>
+    </button>
+    <button type="button" class="bottom-nav__item" data-tab="services">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2 2 7l10 5 10-5-10-5z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/></svg>
+      <span>Services</span>
+    </button>
+    <button type="button" class="bottom-nav__item" data-tab="hire">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+      <span>Hire</span>
+    </button>
+  </nav>
+
+  <!-- Project Case Modal / Mobile Bottom Sheet -->
+  <div class="sheet-modal" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="sheet-modal__backdrop" data-close-modal></div>
+    <div class="sheet-modal__panel">
+      <div class="sheet-handle" aria-hidden="true"></div>
+      <button type="button" class="sheet-close" data-close-modal aria-label="Close details">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <!-- Desktop Footer -->
+  <footer class="desktop-footer">
+    <div class="container desktop-footer__inner">
+      <div class="footer-brand">
+        <span class="brand__mark">HC</span>
+        <div>
+          <strong>Neelagiri Hari Bramha Chari</strong>
+          <span>Freelance Flutter &amp; Full-Stack Developer · Vijayawada, India</span>
+        </div>
+      </div>
+      <div class="footer-nav">
+        <a href="#featured">Showcase</a>
+        <a href="#projects">Projects</a>
+        <a href="#services">Services</a>
+        <a href="#hire">Hire Me</a>
+        <a href="Neelagiri_Hari_Resume%20(1)%20(1)_compressed.pdf" target="_blank" rel="noopener noreferrer">Resume</a>
+      </div>
+      <span class="footer-copy">&copy; <span id="year"></span> Hari Chari</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
